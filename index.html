@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <h2 class="logo">EduLearn</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button onclick="toggleMode()">🌙</button>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1 id="typing"></h1>
+    <p>Upgrade your skills with modern courses</p>
+    <button onclick="showAlert()">Get Started</button>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section class="courses" id="courses">
+    <h2>Popular Courses</h2>
+
+    <div class="card-container">
+        <div class="card">Web Development</div>
+        <div class="card">Java Programming</div>
+        <div class="card">Data Structures</div>
+        <div class="card">AI & ML</div>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+    <div class="about-wrapper">
+
+        <div class="about-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="About">
+        </div>
+
+        <div class="about-content">
+            <h2>About EduLearn</h2>
+
+            <p class="about-desc">
+                EduLearn is a modern online platform designed to help students 
+                learn in a smart and practical way. We focus on real-world skills, 
+                interactive courses, and career growth.
+            </p>
+
+            <div class="about-box">
+                <h3>🎯 Our Mission</h3>
+                <p>To make quality education accessible to everyone, anytime and anywhere.</p>
+            </div>
+
+            <div class="about-box">
+                <h3>🚀 Why Choose Us?</h3>
+                <ul>
+                    <li>Expert-designed courses</li>
+                    <li>Beginner to advanced learning</li>
+                    <li>Hands-on projects</li>
+                    <li>Affordable pricing</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2026 EduLearn | All Rights Reserved</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
